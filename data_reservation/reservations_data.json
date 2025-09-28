@@ -1,0 +1,104 @@
+{
+  "salles": {
+    "2": {
+      "id": 2,
+      "nom": "Salle B",
+      "capacite": 20,
+      "type_salle": "Conference",
+      "etat": "Disponible",
+      "equipements": [],
+      "localisation": "Etage 2",
+      "desctription": null,
+      "date_creation": "2025-09-28T06:50:37.299745269+01:00",
+      "heure_ouverture": 8,
+      "heure_fermeture": 18
+    },
+    "3": {
+      "id": 3,
+      "nom": "Salle C",
+      "capacite": 8,
+      "type_salle": "Bureau",
+      "etat": "Disponible",
+      "equipements": [],
+      "localisation": "Etage 1",
+      "desctription": null,
+      "date_creation": "2025-09-28T06:50:37.299748750+01:00",
+      "heure_ouverture": 8,
+      "heure_fermeture": 18
+    },
+    "1": {
+      "id": 1,
+      "nom": "Salle A",
+      "capacite": 10,
+      "type_salle": "Reunion",
+      "etat": "Disponible",
+      "equipements": [],
+      "localisation": "Etage 1",
+      "desctription": null,
+      "date_creation": "2025-09-28T06:50:37.299396977+01:00",
+      "heure_ouverture": 8,
+      "heure_fermeture": 18
+    }
+  },
+  "utilisateurs": {
+    "2": {
+      "id": 2,
+      "nom": "Bob Martin",
+      "email": "bob@gmail.com",
+      "role": "Utilisateur",
+      "departement": "Marketing",
+      "telephone": null,
+      "actif": true,
+      "date_creation": "2025-09-28T06:50:37.299754760+01:00",
+      "reservations_actives": 0
+    },
+    "1": {
+      "id": 1,
+      "nom": "Aliice Dupont",
+      "email": "alice@gmail.com",
+      "role": "Utilisateur",
+      "departement": "IT",
+      "telephone": null,
+      "actif": true,
+      "date_creation": "2025-09-28T06:50:37.299750904+01:00",
+      "reservations_actives": 0
+    }
+  },
+  "reservations": {
+    "1": {
+      "id": 1,
+      "salle_id": 1,
+      "utilisateur_id": 1,
+      "titre": "Réunion équipe",
+      "description": null,
+      "date_debut": "2025-09-29T09:00:00",
+      "date_fin": "2025-09-29T10:30:00",
+      "statut": "EnAttente",
+      "nombre_participants": 5,
+      "equipements_supplementaires": [],
+      "date_creation": "2025-09-28T06:50:37.299764422+01:00",
+      "date_modification": "2025-09-28T06:50:37.299764952+01:00",
+      "recurrence": null
+    },
+    "2": {
+      "id": 2,
+      "salle_id": 2,
+      "utilisateur_id": 2,
+      "titre": "Présentation client",
+      "description": null,
+      "date_debut": "2025-09-29T14:00:00",
+      "date_fin": "2025-09-29T16:30:00",
+      "statut": "EnAttente",
+      "nombre_participants": 15,
+      "equipements_supplementaires": [],
+      "date_creation": "2025-09-28T06:50:37.299769367+01:00",
+      "date_modification": "2025-09-28T06:50:37.299769895+01:00",
+      "recurrence": null
+    }
+  },
+  "equipements": {},
+  "prochain_id_utilisateur": 3,
+  "prochain_id_salle": 4,
+  "prochain_id_reservation": 3,
+  "prochain_id_equipement": 1
+}
